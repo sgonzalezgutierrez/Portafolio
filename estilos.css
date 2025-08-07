@@ -1,0 +1,195 @@
+/* === VARIABLES === */
+:root {
+  --violeta-principal: #6c4bc1;
+  --violeta-secundario: #a58fe0;
+  --fondo-claro: #f5f2fa;
+  --texto-principal: #1f1f1f;
+  --texto-secundario: #555;
+  --blanco: #fff;
+}
+
+/* === RESETEO BÁSICO === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--fondo-claro);
+  color: var(--texto-principal);
+  line-height: 1.6;
+}
+
+/* === CONTENEDOR GENERAL === */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* === NAVEGACIÓN === */
+nav {
+  background-color: var(--violeta-principal);
+  color: var(--blanco);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem;
+}
+
+a {
+  color: var(--blanco);
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--violeta-secundario);
+}
+
+/* === TITULOS DE CABECERA === */
+.titulos {
+  text-align: center;
+  padding: 2rem 1rem;
+  background-color: var(--blanco);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.titulos h1 {
+  font-size: 2.5rem;
+  color: var(--violeta-principal);
+}
+
+.titulos h3 {
+  color: var(--texto-secundario);
+  font-weight: normal;
+}
+
+.retrato img{
+    border-radius: 50%;
+    width: 150px; /* Ancho y alto iguales para un círculo */
+    height: 150px;
+}
+
+/* === SECCIONES === */
+section {
+  padding: 2rem 1rem;
+}
+
+/* === SOBRE MÍ === */
+#sobreMi {
+  text-align: center;  
+  background-color: var(--blanco);
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+#sobreMi h2 {
+  color: var(--violeta-principal);
+  margin-bottom: 1rem;
+}
+
+/* === EXPERIENCIA === */
+#experiencia {
+  background-color: var(--fondo-claro);
+  padding: 2rem 1rem;
+}
+
+#experiencia .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+
+#experiencia article,
+#experiencia a article {
+  background-color: var(--blanco);
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+#experiencia article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+#experiencia img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+#experiencia iframe {
+  width: 100%;
+  height: 200px;
+  border: none;
+  border-radius: 8px;
+  box-shadow: inset 0 0 4px rgba(0, 0, 0, 0.1);
+}
+
+
+#experiencia a {
+  text-decoration: none;
+  color: inherit;
+  display: contents;
+}
+
+#experiencia p {
+  margin: 0.3rem 0;
+  font-size: 0.95rem;
+}
+
+/* === FOOTER === */
+footer {
+  background-color: var(--violeta-principal);
+  padding: 1rem 0;
+  color: var(--blanco);
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.socialItems {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.socialItems svg {
+  width: 24px;
+  height: 24px;
+  fill: var(--blanco);
+  transition: transform 0.3s ease;
+}
+
+.socialItems a:hover svg {
+  transform: scale(1.1);
+  fill: var(--violeta-secundario);
+}
+
+/* === RESPONSIVE EXTRA === */
+@media (max-width: 600px) {
+  .titulos h1 {
+    font-size: 1.8rem;
+  }
+
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
